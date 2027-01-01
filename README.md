@@ -66,6 +66,10 @@
 
 ## 🌐 社会模拟与Agent社会
 
+### 2025/09 **Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations**
+- **摘要**: 针对生成式Agent在社会仿真中的行为常与真实人类不一致的问题，提出PEBA框架与PersonaEvolve算法，用LLM迭代改写Agent人设，使群体行为分布贴近专家预期，并在枪击事件人群仿真中进行验证
+- [[paper]](https://arxiv.org/abs/2509.16457) [[code]](https://github.com/HATS-ICT/PersonaEvolve)
+
 ### 2025/07 **LLM-Based Social Simulations Require a Boundary**
 - **摘要**: 研究表明基于LLM的社会仿真需要明确的边界约束，以确保仿真的有效性和可控性
 - [[paper]](https://arxiv.org/pdf/2506.19806)
